@@ -1,0 +1,14 @@
+- name: variables (play level)
+  hosts: web
+  vars:
+    COURSE: "Devops with Aws"
+    TRAINER: Sive kumar
+    DURATION: 120HRS
+  tasks:
+  - name: printing course information
+    ansible.builtin.debug:
+      msg: "course is {{ COURSE }} Trainer is {{ TRAINER }} and duration is {{ DURATION }}"
+
+
+
+# Variable referring in ansible "{{ VAR_NAME }}"
