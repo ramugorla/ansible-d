@@ -1,6 +1,7 @@
 - name: install nginx and run 
-  hosts: local 
-  connection: local
+  hosts: web
+  #hosts: local 
+  #connection: local
   become: yes 
   tasks:
   - name: installing nginx
