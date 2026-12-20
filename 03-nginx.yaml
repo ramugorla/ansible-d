@@ -6,7 +6,7 @@
   - name: installing nginx
     ansible.builtin.package:
       name: nginx
-      state: installed 
+      state: absent 
   - name: start nginx 
     ansible.builtin.service:
       name: nginx
