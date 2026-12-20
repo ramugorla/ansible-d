@@ -1,8 +1,8 @@
 - name: install nginx and run 
   hosts: web
   #hosts: local 
-  #connection: local
-  become: yes 
+  #connection: local   # If we use local host then we no need to use user name and pwd in cmd line
+  become: yes  # -b (Become root user)
   tasks:
   - name: installing nginx
     ansible.builtin.package:
