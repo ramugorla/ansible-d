@@ -5,9 +5,9 @@
     GREET: PLAY 
   vars_files:
   - course.yaml
-  vars_prompt:
-  - name: GREET
-    prompt: Please enter wishes
+  # vars_prompt:
+  # - name: GREET
+  #   prompt: Please enter wishes
   tasks:
   - name: preferences
     # vars:
@@ -19,4 +19,4 @@
 # Cmd line args
 # TASK Level
 # Files
-
+#Prompt 
