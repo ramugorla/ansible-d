@@ -1,0 +1,11 @@
+- name: Variables from File
+  hosts: local
+  connection: local
+  vars_files:
+  - course.yaml
+  tasks:
+  - name: referring variable values from File
+    ansible.builtin.debug:
+      msg: "Course is {{ COURSE }} trainer is {{ TRAINER }} and duration is {{ DURATION }}"
+
+      

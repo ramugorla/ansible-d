@@ -1,13 +1,13 @@
 - name: PLAY AND TASK VARS
   hosts: local
   connection: local
-  vars:
+  vars: # PLAY level variables, global variables
     COURSE: AWS
     TRAINER: Siva
     DURATION: 120hrs 
   tasks:
   - name: Task level varaibles 
-    vars:
+    vars: # Task level variables, accessible only with in the task. Task variables can override play level variables. Local variables
       COURSE: "Ansible"
       TRAINER: Ramu
       DURATION: 10hrs 
