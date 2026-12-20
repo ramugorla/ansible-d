@@ -1,0 +1,17 @@
+- name: variable preferences 
+  hosts: local
+  connection: local
+  vars:
+    GREET: PLAY 
+  vars_files:
+  - course.yaml
+  vars_prompt:
+  - name: GREET
+    prompt: Please enter wishes
+  tasks:
+  - name: preferences
+    vars:
+    GREET: TASK
+    ansible.builtin.debug:
+      msg: "Hello from {{ GREET }}"
+

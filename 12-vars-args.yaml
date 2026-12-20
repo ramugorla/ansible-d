@@ -5,3 +5,10 @@
   - name: print the variable
     ansible.builtin.debug:
       msg: "Course is {{ COURSE }}, Duration is {{ DURATION }}, Trainer is {{ TRAINER }}"
+
+
+
+
+# CMD to execute script 
+# ansible-playbook -i inventory.ini 12-vars-args.yaml -e "COURSE='Devops with GCP'" -e "DURATION=10hrs" -e "TRAINER=Charan"
+
