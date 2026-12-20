@@ -3,8 +3,8 @@
   connection: local
   vars:
     COURSE: AWS
-    TRAINER: Ramu
-    DURATION: 10hrs 
+    TRAINER: Siva
+    DURATION: 120hrs 
   tasks:
   - name: Task level varaibles 
     vars:
