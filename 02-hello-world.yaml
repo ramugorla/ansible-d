@@ -3,5 +3,4 @@
   tasks:
   - name: hello world msg 
     ansible.builtin.debug:
-      msg: "{{ Hello world }}"   # This variable referring in ansible --- Shell -- $VAR_NAME or ${VAR_NAME}
-
+      msg: "Hello world"   
