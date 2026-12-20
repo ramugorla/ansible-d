@@ -1,3 +1,4 @@
+- name: PLAY AND TASK VARS
   hosts: local
   connection: local
   vars:
