@@ -14,5 +14,6 @@
       linux: shell
       cloud: aws 
     tasks:
-    - name: printing course info 
-      msg: "Course is {{ course }}, {{ duration }} topics are {{ topics }} live is {{ live }} and tools are {{ tools }}"
+    - name: printing course info
+      ansible.builtin.debug:
+        msg: "Course is {{ course }}, {{ duration }} topics are {{ topics }} live is {{ live }} and tools are {{ tools }}"
