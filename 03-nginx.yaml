@@ -7,7 +7,7 @@
     ansible.builtin.package:
       name: nginx
       state: absent 
-  - name: start nginx 
-    ansible.builtin.service:
-      name: nginx
-      state: started 
+  # - name: start nginx 
+  #   ansible.builtin.service:
+  #     name: nginx
+  #     state: started 
