@@ -1,0 +1,11 @@
+- name: Task Level 
+  hosts: local
+  connection: local
+  tasks:
+  - name: Task level varaibles 
+    vars:
+      COURSE: "Ansible"
+      TRAINER: Ramu
+      DURATION: 10hrs 
+    ansible.builtin.debug:
+      msg: "Course is {{ COURSE }} trainer is {{ TRAINER }} and duration is {{ DURATION }}"
